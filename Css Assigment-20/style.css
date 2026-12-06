@@ -1,0 +1,292 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(14, 6, 15);
+    height: 100px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-left: 190px;
+}
+.test{
+    color: blueviolet;
+}
+header a{
+    color: white;
+    font-size: 20px;       
+}
+header a:hover{
+    border-bottom: 5px solid blueviolet;
+    font-size: 25px;
+
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+    background-color: blueviolet;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    
+}
+.head{
+    display: flex;
+    font-size: 40px;
+    line-height: 2;
+}
+nav .css{
+    color: rgb(59, 1, 83);
+}
+nav button{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(152, 71, 228);
+    
+}
+nav button:hover{
+    background-color: white;
+    tab-size: 40px;
+}
+.first{
+    background-color: aliceblue;
+    line-height: 2;
+    text-align: center;
+    height: 700px;
+    padding-top: 30px;
+}
+.first span{
+    color: darkmagenta
+}
+.first p{
+    color: gray;
+}
+.big{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.box1{
+    width: 300px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box1 .icon{
+    font-size: 50px;
+    padding-bottom: 20px;
+
+}
+.box1 p{
+    text-align: center;
+    color: gray;
+}
+
+.box1:hover{
+    border-top: 5px solid darkorchid;
+}
+.second{
+    height: 700px;
+   text-align: center;
+   background-color: thistle;
+   line-height: 2;
+   padding-top: 30px;
+}
+.second h1{
+    font-size: 40px;
+}
+.second span{
+     color: darkmagenta
+}
+.second p{
+    color: gray;
+    font-size: 20px;
+}
+.but button{
+   
+    width: 150px;
+    height: 70px;
+    gap: 25px;
+   
+}
+.but button:first-child{
+    background-color: salmon;
+}
+.but button:nth-child(2){
+    background-color: lightcyan;
+}
+.but button:nth-child(3){
+    background-color: springgreen;
+}
+.but button:last-child{
+    background-color: hotpink;
+}
+
+.but button:hover{
+    border: 5px solid darkgrey;
+    font-size: 20px;
+}
+.third{
+    height: 700px;
+    background-color: powderblue;
+    text-align: center;
+    padding-top: 30px;
+    
+}
+.third h1{
+    font-size: 40px;
+}
+.third span{
+    color: blueviolet;
+}
+
+.third p{
+    font-size: 20px;
+    color: gray;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 300px;
+    background-color: #452bc4;
+    border-radius: 20px;
+}
+.box2 span{
+    color: #452bc4;
+    font-size: 40px;
+}
+.box2:hover{
+    content: icon;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.box2:hover h1{
+    display: none;
+}
+.box2:hover span{
+    display: block;
+}
+
+.forth{
+    background-color: #8C87E6;
+    height: 700px;
+    text-align: center;
+    padding-top: 200px;
+}
+.forth h1{
+    font-size: 40px;
+}
+.forth span{
+    color: blueviolet;
+}
+.forth p{
+    color: gray;
+    font-size: 25px;
+}
+
+.tooltip-btn {
+    background-color: darkblue;
+    color: white;
+    padding: 14px 28px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+}
+.tooltip-btn::after {
+    content: "I am a CSS tooltip!";
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: darkblue;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+}
+.tooltip-btn:hover::after {
+    opacity: 1;
+}
+.fifth{
+    height: 500px;
+    background-color: thistle;
+    text-align: center;
+    padding: 40px;
+}
+.fifth h1{
+    font-size: 40px;
+    padding: 20px;
+}
+.fifth span{
+    color: blueviolet;
+}
+.fifth p{
+    color: gray;
+    font-size: 25px;
+    padding: 20px;
+}
+.fifth input{
+    width: 400px;
+    height: 50px;
+    font-size: 25px;
+    padding: 20px;
+    border-radius: 10px;
+   outline: none;
+}   
+.fifth input:focus{
+    border-color: blueviolet;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(14, 6, 15);
+    color: white;
+    height: 120px;
+    padding: 20px;
+    
+}
+.fot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer img{
+    width: 100px;
+    height: 100px;
+}
