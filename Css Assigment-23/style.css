@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: "Monsieur La Doulaise", cursive;
+   font-weight: 400;
+   font-style: normal;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* background-color: rgb(145, 182, 72); */
+    height: 100px;
+    font-size: 25px;
+}
+header a{
+    text-decoration: none;
+    color: black;
+}
+header a:hover{
+    border-bottom: 2px solid black;
+    font-size: 26px;
+}
+header button{
+    background-color: rgb(37, 73, 23);
+    width: 150px;
+    height: 50px;
+    border-radius: 50px;
+    color: white;
+}
+header button:hover{
+    font-size: 18px;
+}
+.first{
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    
+}
+.first .text{
+         font-size: 30px;
+         text-align: center;
+         margin-top: 100px;
+}
+.first span{
+    background-color: rgb(91, 156, 17);
+}
+
+.first button{
+    width: 150px;
+    height: 50px;
+    border-radius: 50px;
+}
+.first .but{
+    background-color:rgb(91, 156, 17) ;
+}
+.first img{
+    width: 650px;
+    height: 650px;
+    padding-top: 20px;
+}
