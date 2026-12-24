@@ -1,77 +1,119 @@
-#body{
-    background-image: url(https://i.pinimg.com/736x/71/0a/ac/710aac65f61edc2c21b64b233f7dbd85.jpg);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("https://i.pinimg.com/736x/71/0a/ac/710aac65f61edc2c21b64b233f7dbd85.jpg");
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
+    background-color: black;
+
     font-size: 25px;
+
     display: grid;
-    grid-template-areas: "header header header"
-                         "main main main";
-
+    grid-template-areas:
+        "header header header"
+        "main main main";
 }
-header{
+
+header {
     grid-area: header;
-}
-main{
-    grid-area: main;
-}
-
-header{
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 100%;
 }
-.head{
+
+main {
+    grid-area: main;
+    width: 100%;
+}
+
+.head {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
 }
 
-header img{
+header img {
     width: 100px;
     height: 100px;
 }
-header h1{
+
+header h1 {
     color: rgb(245, 243, 243);
 }
 
-
-.Assigment{
+.Assigment {
     display: flex;
     justify-content: center;
     align-items: center;
     margin-top: 50px;
-    
+    width: 100%;
 }
 
-.class{
-    color: rgb(255, 255, 255);
+.class {
+    color: white;
     font-weight: bold;
     font-size: 25px;
 }
-#table{
-    color: rgb(255, 255, 255);
+
+#table {
+    width: 100%;
+    color: white;
     background-color: black;
     font-weight: bold;
     font-size: 25px;
 }
-a{
-    color: rgb(255, 255, 255);
-    
+
+a {
+    color: white;
 }
-button{
+
+button {
     color: black;
     background-color: black;
 }
-@media screen and (min-width:768) and (max-width:1023px) {
-    body{
-        grid-template-areas: "header header"
-                         "main main";
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    body {
+        grid-template-areas:
+            "header header"
+            "main main";
     }
 }
-@media screen and (min-width:400px) and (max-width:767px) {
-    body{
-        grid-template-areas: "header"
-                             "main";
+
+@media screen and (max-width: 767px) {
+    body {
+        grid-template-areas:
+            "header"
+            "main";
+    }
+
+    header img {
+        width: 65px;
+        height: 65px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .head {
+        gap: 15px;
+    }
+
+    #table {
+        font-size: 16px;
     }
 }
