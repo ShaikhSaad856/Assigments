@@ -1,42 +1,77 @@
 #body{
-    background: url(https://img.magnific.com/free-vector/abstract-blue-light-pipe-speed-zoom-black-background-technology_1142-9530.jpg?semt=ais_hybrid&w=740&q=80);
+    background-image: url(https://i.pinimg.com/736x/71/0a/ac/710aac65f61edc2c21b64b233f7dbd85.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     font-size: 25px;
+    display: grid;
+    grid-template-areas: "header header header"
+                         "main main main";
 
 }
-.header{
-     display: flex;
-     align-items: center;
-     justify-content: space-between;
-     padding: 20px;
+header{
+    grid-area: header;
 }
-.header img{
+main{
+    grid-area: main;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+header img{
     width: 100px;
-    height: auto;
+    height: 100px;
 }
-.header h1{
+header h1{
+    color: rgb(245, 243, 243);
+}
+
+
+.Assigment{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
     
-    color: white;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-style: italic;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    margin: 0;
 }
 
 .class{
-    color: white;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 25px;
 }
 #table{
-    color: white;
+    color: rgb(255, 255, 255);
+    background-color: black;
+    font-weight: bold;
+    font-size: 25px;
 }
 a{
-    color: white;
+    color: rgb(255, 255, 255);
     
 }
 button{
     color: black;
     background-color: black;
+}
+@media screen and (min-width:768) and (max-width:1023px) {
+    body{
+        grid-template-areas: "header header"
+                         "main main";
+    }
+}
+@media screen and (min-width:400px) and (max-width:767px) {
+    body{
+        grid-template-areas: "header"
+                             "main";
+    }
 }
