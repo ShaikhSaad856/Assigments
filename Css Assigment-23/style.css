@@ -3,14 +3,13 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Georgia, serif;
+  
 }
 
 body{
   background: #FDF8EC;
-  color: #1A2E1A;
+  color: #1A2E1A; 
 }
-
-
 header{
   display: flex;
   justify-content: space-between;
