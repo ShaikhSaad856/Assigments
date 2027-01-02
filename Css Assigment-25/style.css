@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.all a:hover{
+      color: gray;
+}
+.all h2:hover{
+    color: gray;
+}
+.all ol:hover{
+    color: gray;
+}
+.all h1:hover{
+    color: gray;
+}
+
+
+a{
+    color: black;
+    text-decoration: none;
+}
+small{
+    color: grey;
+    font-size: 15px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+    font-weight: bolder;
+    padding-left: 10px;
+}
+.head-1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+.head-2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+.head-but{
+    background-color: skyblue;
+    border-radius: 50px;
+    font-size: 18px;
+    width: 200px;
+    
+}
+.head-but:hover{
+    background-color: darkcyan;
+    width: 210px;
+}
+nav{
+    text-align: center;
+}
+.news-logo{
+ 
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+}
+.nav-1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-transform: uppercase;
+    border: 1px solid rgba(128, 128, 128, 0.9);
+    padding: 10px;
+    
+}
+.grid-1{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    margin-top: 50px;
+    padding-left: 20px;
+}
+.grid-1 div{
+    border: 2px solid red;
+    width: auto;
+    height: 500px;
+   
+}
+.grid-1 .box-1{
+     padding: 10px 10px 0px 0px;
+     border-top: 1px solid rgba(128, 128, 128, 0.5);
+     border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+     border-left: none;
+     border-right: none;
+
+}
+.grid-1 .box-1 img{
+    width: 550px;
+    height: 300px;
+    overflow: hidden;
+    object-fit: cover;
+}
+.grid-1 .box-1 h2{
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.grid-1 .box-2{
+     padding: 10px 10px 10px 10px;
+     border-top: 1px solid rgba(128, 128, 128, 0.5);
+     border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+     border-left: 1px solid rgba(128, 128, 128, 0.5) ;
+     border-right: none;
+
+}
+.grid-1 .box-2 img{
+    width: 520px;
+    height: 200px;
+    overflow: hidden;
+    object-fit: cover;
+}
+.grid-1 .box-2 h2{
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+}
+.grid-1 .box-3{
+     padding: 10px 10px 10px 10px;
+     border-top: 1px solid rgba(128, 128, 128, 0.5);
+     border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+     border-left: 1px solid rgba(128, 128, 128, 0.5) ;
+     border-right: none;
+
+}
+.grid-1 .box-3 img{
+    width: 455px;
+    height: 200px;
+    overflow: hidden;
+    object-fit: cover;
+}
+.grid-1 .box-6{
+    background-color: rgb(185, 222, 255);
+    padding: 10px;
+     border-top: 1px solid rgba(128, 128, 128, 0.5);
+     border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+     border-left: 1px solid rgba(128, 128, 128, 0.5) ;
+     border-right: none;
+}
+.grid-1 .box-6 ol{
+    padding-left: 10px;
+    list-style-position: inside;
+    font-size: 18px;
+}
+.grid-1 ::marker{
+    color: red;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.grid-1 .box-9{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 10px 10px 10px;    
+    border-top: 1px solid rgba(128, 128, 128, 0.5);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+    border-left: 1px solid rgba(128, 128, 128, 0.5) ;
+    border-right: none;
+    
+}
+.grid-1 .box-9 img{
+    width: 220px;
+    height: 400px;
+    overflow: hidden;
+    
+}
+.part-2{
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  margin-top: 30px;
+  margin-left: 10px;
+ 
+}
+.part-2 article{
+     display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-top: 20px;
+  gap: 10px;
+
+}
+.art div{
+    width: auto;
+    height: 450px;
+    border-left: 1px solid rgba(128, 128, 128, 0.5) ;
+    
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.art img{
+    width: 400px;
+    height: 300px;
+    overflow: hidden;  
+    object-fit: cover;  
+}
+.art h1{
+    text-decoration: double;
+    text-transform: uppercase;
+}
+.part-3{
+    margin-top: 20px;
+}
+.games{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 10px;
+}
+.game-1{
+    display: flex;
+   
+    align-items: center;
+    width: 250px;
+    height: 170px;
+    gap: 20px;
+}
+.game-1 img{
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+    overflow: hidden;
+    object-fit: cover;
+}
+.game-1:hover{
+    background-color: rgba(128, 128, 128, 0.5);
+    border-radius: 30px;
+}
+.game-1 h2{
+    font-size: 18px;
+}
